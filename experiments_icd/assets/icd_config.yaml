@@ -1,0 +1,5 @@
+negative_prefix: "I want you avoid any specific identification or categorization of the objects depicted."
+if_cd: True
+if_icd: True
+cd_alpha: 1.0
+cd_beta: 0.1
